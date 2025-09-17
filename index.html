@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مناهج المرحلة الثانوية الكاملة - جميع الصفوف والترمين</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h1>مناهج المرحلة الثانوية الكاملة</h1>
+                    <span class="subtitle">جميع الصفوف والترمين - اللغة الإنجليزية والكيمياء</span>
+                </div>
+                <div class="header-stats">
+                    <div class="stat">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span id="total-months">5 شهور دراسية</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-book"></i>
+                        <span id="total-lessons">0 محاضرة</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-file-pdf"></i>
+                        <span id="total-pdfs">0 ملف PDF</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Grade Tabs -->
+            <section class="grade-tabs">
+                <div class="tabs-container">
+                    <button class="tab-button active" data-grade="grade1">
+                        <i class="fas fa-user-graduate"></i>
+                        الصف الأول الثانوي - ترم أول
+                    </button>
+                    <button class="tab-button" data-grade="grade2">
+                        <i class="fas fa-user-graduate"></i>
+                        الصف الثاني الثانوي - ترم أول
+                    </button>
+                    <button class="tab-button" data-grade="grade1_term2">
+                        <i class="fas fa-user-graduate"></i>
+                        الصف الأول الثانوي - ترم ثاني
+                    </button>
+                    <button class="tab-button" data-grade="grade2_term2">
+                        <i class="fas fa-user-graduate"></i>
+                        الصف الثاني الثانوي - ترم ثاني
+                    </button>
+                    <button class="tab-button" data-grade="grade3">
+                        <i class="fas fa-user-graduate"></i>
+                        الصف الثالث الثانوي - إنجليزي
+                    </button>
+                    <button class="tab-button" data-grade="grade3_chemistry">
+                        <i class="fas fa-flask"></i>
+                        الصف الثالث الثانوي - كيمياء
+                    </button>
+                </div>
+            </section>
+
+            <!-- Course Overview -->
+            <section class="course-overview">
+                <h2><i class="fas fa-info-circle"></i> نظرة عامة على المنهج</h2>
+                <div class="overview-grid">
+                    <div class="overview-card">
+                        <i class="fas fa-play-circle"></i>
+                        <h3>محاضرات فيديو</h3>
+                        <p>شرح تفصيلي لجميع القواعد والمفاهيم</p>
+                    </div>
+                    <div class="overview-card">
+                        <i class="fas fa-clipboard-check"></i>
+                        <h3>امتحانات وتقييمات</h3>
+                        <p>بنوك أسئلة واختبارات شاملة</p>
+                    </div>
+                    <div class="overview-card">
+                        <i class="fas fa-file-alt"></i>
+                        <h3>مواد مساعدة</h3>
+                        <p>ملفات PDF ومراجع تعليمية</p>
+                    </div>
+                    <div class="overview-card">
+                        <i class="fas fa-users"></i>
+                        <h3>تفاعل مباشر</h3>
+                        <p>محاضرات لايف وتفاعل مع الطلاب</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Course Units -->
+            <section class="course-units" id="course-units">
+                <h2><i class="fas fa-list"></i> محتويات المنهج</h2>
+                <div class="units-container" id="units-container">
+                    <!-- Units will be loaded here dynamically -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Loading Spinner -->
+    <div class="loading" id="loading">
+        <div class="spinner"></div>
+        <p>جاري تحميل المحتوى...</p>
+    </div>
+
+    <!-- Modal for Lesson Details -->
+    <div class="modal" id="lesson-modal">
+        <div class="modal-content">
+            <span class="close" id="close-modal">&times;</span>
+            <div class="modal-header">
+                <h3 id="modal-title"></h3>
+                <span class="lesson-type" id="modal-type"></span>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <!-- Lesson details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
